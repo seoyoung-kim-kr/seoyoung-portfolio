@@ -7,7 +7,7 @@ export default function Hero() {
       <div className="max-w-3xl mx-auto flex flex-col items-center text-center">
         {/* Headline & Bio */}
         <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold bg-brand-pink/40 text-brand-dark dark:text-brand-light border border-brand-pink/60 mb-4 shadow-sm">
-          Frontend Developer · 4년 차
+          Frontend Developer · 경력 4년
         </span>
 
         <h1 className="text-2xl xs:text-3xl sm:text-5xl font-extrabold tracking-tight text-brand-dark dark:text-brand-light mb-4 break-keep">
