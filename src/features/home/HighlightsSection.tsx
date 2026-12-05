@@ -7,8 +7,8 @@ type Metric = {
 
 const METRICS: Metric[] = [
   { label: "레거시 통합", value: "사이트 8개 → 1개" },
-  { label: "서비스 규모", value: "29개 페이지 · 평일 약 270명" },
-  { label: "공용 위젯", value: "29개 중 24개 페이지" },
+  { label: "서비스 규모", value: "평일 일 평균 약 270명" },
+  { label: "공용 위젯", value: "대부분의 페이지" },
   { label: "대용량 폼", value: "최대 1,700행 · 약 5,000칸" },
 ];
 
